@@ -1,0 +1,9 @@
+Makefile
+Makefile.old
+MYMETA.json
+MYMETA.yml
+META.json
+MANIFEST.bak
+blib/
+pm_to_blib
+*.tar.gz
